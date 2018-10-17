@@ -1,6 +1,6 @@
-# Welcome to the MDBook wiki!
+**# Welcome to the MDBook wiki!**
 
-General terms
+**General terms**
 >doctor - a person licensed to practice medicine, as a physician, surgeon, dentist, or veterinarian.
 
 >Headache - a pain located in the head, as over the eyes, at the temples, or at the base of the skull.
@@ -32,12 +32,11 @@ Another source for [Medical Issues](https://www.medicinenet.com/diseases_and_con
 >“Dictionary.com.” Dictionary.com, Dictionary.com, www.dictionary.com/.
 
 >“Doctor.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/doctor.
-“Doctor.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/doctor.
-“Doctor.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/doctor.
-“Doctor.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/doctor.
 
-https://www.dictionary.com/browse/doctor
-https://www.dictionary.com/browse/headache?s=t
-https://www.dictionary.com/browse/blemish?s=t
-https://www.dictionary.com/browse/cancer?s=t
-https://www.dictionary.com/browse/skin?s=ts
+>“Headache.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/headache.
+
+>“Blemish.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/blemish.
+
+>“Cancer.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/cancer.
+
+>“Skin.” Dictionary.com, Dictionary.com, www.dictionary.com/browse/skin.
