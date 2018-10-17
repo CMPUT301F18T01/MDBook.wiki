@@ -1,4 +1,4 @@
-**# Welcome to the MDBook wiki!**
+# **Welcome to the MDBook wiki!**
 
 **General terms**
 >doctor - a person licensed to practice medicine, as a physician, surgeon, dentist, or veterinarian.
@@ -20,7 +20,7 @@ Here is a good source for [Medical Problems](https://www.webmd.com)
 Another source for [Medical Issues](https://www.medicinenet.com/diseases_and_conditions/alpha_a.htm)
 
 
-# Reference 
+## Reference 
 >Brind’Amour, Katherine. “Skin Disorders: Pictures, Causes, Symptoms, Treatments, and Prevention.” Healthline, Healthline Media, 16 Aug. 2016, www.healthline.com/health/skin-disorders.
 
 >“Medical Dictionary of Medical Terms and Definitions on EMedicineHealth.com.” EMedicineHealth, www.emedicinehealth.com/medical-dictionary-definitions/article_em.htm.
