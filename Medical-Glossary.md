@@ -1,4 +1,4 @@
-# **Welcome to the MDBook wiki!**
+# **Medical Glossary!**
 
 **General terms**
 >doctor - a person licensed to practice medicine, as a physician, surgeon, dentist, or veterinarian.
