@@ -1,6 +1,6 @@
-| ﻿   DATE                                                                   | RELEASE                                                                                                                        
+| ﻿                                                                     | RELEASE                                                                                                                        |
 |----------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-|                                                                 |                                                                                                                                |
+| DATE                                                                 |                                                                                                                                |
 | November 2nd                                                         | UML Design (Part 3)                                                                                                            |
 | November 3rd                                                         | Create the MDBook project on Android Studio                                                                                    |
 | November 3rd                                                         | Create the interface layouts similar to the storyboard (with dummy entities)                                                   |
@@ -9,9 +9,9 @@
 | November 6th                                                         | Have some working entities ready:                                                                                              |
 |                                                                      | Login activity for Patient and Care- Provider                                                                                  |
 |                                                                      | Logging in as Patient should take to home page for the Patient where they can:                                                 |
-|                                                                      | ---> Add Problems                                                                                                                   |
-|                                                                      | ---> Edit Problems                                                                                                                  |
-|                                                                      | ---> View Problems                                                                                                                  |
+|                                                                      | Add Problems                                                                                                                   |
+|                                                                      | Edit Problems                                                                                                                  |
+|                                                                      | View Problems                                                                                                                  |
 |                                                                      | Delete Problems                                                                                                                |
 |                                                                      | View Patient profile                                                                                                           |
 |                                                                      | Edit Patient profile                                                                                                           |
