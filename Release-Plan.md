@@ -6,7 +6,7 @@
 | November 4th  | Create a java interface documentation of the model classes and their public methods (at least) |                                                             |
 | November 5th  | "Have activity where the user can create an account                                            | store the created account into server."                     |
 | November 6th  | Have some working entities ready:                                                              |                                                             |
-|               | "●      Login activity for Patient                                                             | Care- Provider"                                             |
+|               | ●      Login activity for Patient                                                             | Care- Provider"                                             |
 |               | ●      Logging in as Patient should take to home page for the Patient where they can:          |                                                             |
 |               | ○      Add Problems                                                                            |                                                             |
 |               | ○      Edit Problems                                                                           |                                                             |
