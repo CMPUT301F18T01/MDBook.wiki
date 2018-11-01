@@ -19,3 +19,5 @@
  - [Glossary and Information Sources](https://github.com/CMPUT301F18T01/MDBook/wiki/Medical-Glossary)
 ----
 **Project Part 3 Deliverables**
+- Object-Oriented Analysis and Design
+- Unit Testing
