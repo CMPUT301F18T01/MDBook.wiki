@@ -23,7 +23,7 @@ Specific use cases in which certain aspects of the case will throw an error.
 and request the user to type in valid credentials.
 
 
-### Problem / Task
+### Problem
 A medical issue that the Patient has, this is then recorded by the Patient and documented in the app. A problem will contain a Title, date of when it started, and a short description.
 >eg. An skin rash that has occured in a patient.
 
@@ -33,21 +33,21 @@ Each record must contain a photo, body location, geo location, title, timestamp,
 >eg. Every day the rash is getting worse and worse by turning more red, a record of it would be a timeline of this occuring.
 
 ### Geo Location
-Geo Location is the physical location of where an record or problem occur.
+Geo Location is the geographical location of where an record or problem occur.
 >eg. The rash occuring while I was in the states and got worse and I return to Canada.
 
 ### User 
-A User is an account that is logged into the account. There are two types of accounts:
- - **Patient** - an account in which the user can create or edit problems and monitor their existing problems. Or they create or edit records in their problems.   
- - **Caretaker** - an account in which a person who has access to a Patient account's problems, they are not allowed to edit the users problems, but they are allowed to leave comments on users problems or records.
+A User is a person that is logged into an account. There are two types of accounts:
+ - **Patient** - an account in which the user can create, edit and monitor their problems and records.
+ - **Caretaker** - an account in which a person maintains a list of assigned patient accounts problems, of which they are not allowed to edit, but are allowed to leave comments.
 
-A account must be in either User's or Caretaker. 
+A account must belong to either a Patient or a Caregiver. 
 
 ### Patient
-Could be a user that needs to log all their medical issues to show to a medical professional. An user that contains a list of all the users medical problems and for each problem it records the history.  
+Could be a user that needs to log all their medical issues to show to a medical professional. A user that contains a list of all their medical problems and for each problem a history of records is maintained.  
 
 ### Caretaker
-A caretaker is a user that is in charge of a patient, the caretaker must keep track of all their patients that are assigned under them. They must be able to view all their patients problems and must be able to leave comments on their patients problems. 
+A caretaker is a user that is in charge of one or more patients. The caretaker must keep track of all their patients that are assigned to them. They must be able to view all their patients problems and must be able to leave comments on their patients problems. 
 
 
   
