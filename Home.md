@@ -1,12 +1,12 @@
 ### Welcome to the MDBook wiki!
 ---
 ## Team Members
-- James Aina - _Jydobee_
-- Jayanta Chatterjee - _jay064_
-- Noah Burghardt -  _haondt_
-- Raj Kapadia  - _rkkapadia_
-- Thomas Chan - _tcchan97_
-- Vanessa Peng - _Vanessa0122_
+- James Aina - _Jydobee_ - jaina@ualberta.ca
+- Jayanta Chatterjee - _jay064_ - jayanta@ualberta.ca
+- Noah Burghardt -  _haondt_ - burghard@ualberta.ca
+- Raj Kapadia  - _rkkapadia_ - rkkapadi@ualberta.ca
+- Thomas Chan - _tcchan97_ - tcchan@ualberta.ca
+- Vanessa Peng - _Vanessa0122_ - yp4@ualberta.ca
 
 **TA:** Shaiful Chowdhury
  
