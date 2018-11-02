@@ -1,15 +1,3 @@
-| Use Case | LogIn |
-|-|-|
-|Participating Actors |Patient or Caregiver|
-|Goal |Allow user to log in and show the appropriate dashboard/landing page for user type|
-||Also allows user to create a new profile|
-|Trigger |Open app without having logged in previously|
-|Precondition |User is not already logged in (or has logged out)|
-|PostCondition |Appropriate dashboard/landing/home page is shown for user type if login, launches createProfile task if they choose to do that|
-|Basic flow| 1)The application provides a box to input theLogin Info <br> 2)User inserts their login information <br>3)User selects the “Login” Button<br>4)The application directs the user into the main menu for the type of user|
-|Exceptions|**The login info does not match any existing profile** <br>1) Systems prompt the user put in a valid login information <br> 2) The user enters the right login info and goes back to 3|
-
-
 
 | Use Case |US 01.01.01-02-03 AddProblem |
 |-|-|
@@ -140,7 +128,7 @@
 |Basic flow| 1)The user click the view record button for a specific problem<br>2) The system displays the details for that specific problem|
 |Exceptions|**No Record Exist**<br>1.The user has no record attached to that problem<br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no record attached to that problem|
 
-| Use Case |10. ViewRecord|
+| Use Case |US 07.01.02 ViewRecord|
 |-|-|
 |Participating Actors |Patient or Caregiver|
 |Goal |Allow patient or caregiver to view the details of a given record|
@@ -192,7 +180,7 @@
 
 
 
-| Use Case |13. ViewPatient|
+| Use Case |US 07.01.02 ViewPatient|
 |-|-|
 |Participating Actors |Caregiver or Patient|
 |Goal |Show the profile of a selected patient|
@@ -212,6 +200,9 @@
 |Trigger |Device reconnecting to the network|
 |Precondition |Local changes (or creations of problems, records or accounts) are made to patient records/problems while not connected to the internet|
 |PostCondition |Changes are synced (once network connectivity is regained)|
+|Basic flow| User does not need to do anything; saves every once a while if the internet is not available|
+|Exceptions| **Low Storage**<br>If the local disk does not have enough storage to save|
+
 
 | Use Case | US 08.01.01(2) SyncOnceOnline |
 |-|-|
@@ -220,23 +211,19 @@
 |Trigger |Device reconnecting to the network|
 |Precondition |Local changes (or creations of problems, records or accounts) are made to patient records/problems while not connected to the internet|
 |PostCondition |Changes are synced (once network connectivity is regained)|
+|Basic flow| User does not need to do anything; saves once there is internet connection|
+|Exceptions| N/A|
 
-| Use Case | US 06.01.01 AssignedPatients |
+
+| Use Case | US 06.01.01 AssignedPatientsList |
 |-|-|
 |Participating Actors |Care Giver|
 |Goal |Serve as the landing page when a caregiver logs in, shows them a list of patients they are assigned to|
 |Trigger |User logs in as a caregiver|
 |Precondition |App is opened|
 |PostCondition |List of patients is shown|
-
-| Use Case | 19. TakePhoto |
-|-|-|
-|Participating Actors |user|
-|Goal |Launch camera, take photo, send photo back to launching task|
-||Photo must be under 65536 bytes in size|
-|Trigger |Pressing the “Take Photo” Button|
-|Precondition |The previous task requires a photo|
-|PostCondition |The user is returned to the previous task|
+|Basic flow|1) The user logs into the application as a caregiver<br>2) The system display a scrollable list view of the patients he/she has added|
+|Exceptions|**List empty exception**<br>The system display and empty list view with no patients|
 
 | Use Case | US 10.01.01 PickLocation |
 |-|-|
@@ -245,6 +232,9 @@
 |Trigger |“Choose Location” button in a particular interface is selected|
 |Precondition |Launching activity has location parameter|
 |PostCondition |Return to previous activity and pass selected location|
+|Basic flow|1) When adding a new record<br>2) Click add location<br> 3)Drop pin on map|
+|Exception|**No connection exception**<br> not connected to internet|
+
 
 | Use Case | US 10.02.01 showRecordLocation |
 |-|-|
@@ -253,6 +243,9 @@
 |Trigger |“Show map” button in a particular interface is selected|
 |Precondition |A patient's record is selected|
 |PostCondition |Return to previous activity |
+|Basic flow| 1) When the user is showAllRecordLocations<br>2) Select a recorded location from the map to show the record|
+|Exception|**No locations added exception**<br> user doesn't have any records with tagged geo-locations|
+
 
 | Use Case | US 10.03.01 showAllRecordLocations |
 |-|-|
@@ -261,6 +254,8 @@
 |Trigger |“Show map” button in a particular interface is selected|
 |Precondition |A patient is selected|
 |PostCondition |Return to previous activity |
+|Basic flow|By selecting the "show map" button, the user can see all geolocations tagged to specific locations which where added to record|
+|Exception|**No locations added exception**<br> user doesn't have any records with tagged geo-locations|
 
 | Use Case | US 07.01.01 AddPatient |
 |-|-|
@@ -272,13 +267,15 @@
 |Basic flow|1) The Care provider clicks the add patient button<br> 2)The system provides the user with empty fields to include the fill, specifying the required fields<br>3) Their provides all the required information<br>4) The user clicks the save button<br>5) The system stores the new patient and updates the scrollable view patients list|
 |Exceptions|**The Patient Account Doesn't Exist**<br>1) The patient the Caregiver tries to add doesn’t have an existing account<br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The systems informs the caregiver that the patient they          are trying to add doesn’t exist<br>**The Patient is already attached to the Caregiver** <br>2 The Caregiver tries add a patient he/she is already attached to: <br>&nbsp;&nbsp;&nbsp;&nbsp;2.1 The system informs the user that they patient is already has already been added before <br>&nbsp;&nbsp;&nbsp;&nbsp;2.2 The system goes back to displaying a scrollable view of patient he has added|
 
-| Use Case | 22. BodyLocations |
+| Use Case |US 02.04.01 BodyLocations |
 |-|-|
 |Participating Actors |Patient |
 |Goal |Add front and back body location photos to indicate where photo record were taken on the patient’s body |
 |Trigger |front body and back body will be displayed at the same time, and the user is going to choose the location.|
 |Precondition |User should enter where he is experiencing the symptoms on his/her body. |
 |PostCondition |The system will save the picture of the body location (or maybe the name of the body part).|
+|Basic flow|1) When user is creating another record, they have the option to select body location by clicking bodyLocation button<br>2) Click save to attached body location to record.|
+|Exceptions| N/A|
 
 | Use Case | US 02.09.01 RemindPatient |
 |-|-|
@@ -287,7 +284,8 @@
 |Trigger |An amount of time has passed since a problem was last updated|
 |Precondition |User is a patient, with a problem and records that satisfy the trigger|
 |PostCondition |A notfication pops up on the users phone, and a delay is set until the next notification (assuming the user doesn’t add a record, resetting the timer)|
-
+|Basic flow|1) User clicks "add reminder" button when adding a new record|
+|Exceptions|N/A|
 
 | Use Case |US 04.01.01 - US 04.03.01 SearchProblems|
 |-|-|
@@ -296,3 +294,16 @@
 |Trigger |Search button|
 |Precondition |The user is either a patient viewing their own profile or a caregiver view the profile of a patient|
 |PostCondition |Display the search result in a ViewProblems task|
+|Basic flow|1) The user click the search button<br>2) The systems the user with a search box that lets the user input the search keyword(s)<br>3)The user inputs the keyword for the search<br>4)The system displays all the problems related to that keyword|
+|Exceptions|**No matches exception**<br>The user searches for a keyword that does not match any problem title<br>The systems informs the user that no matches were found.|
+
+| Use Case | LogIn |
+|-|-|
+|Participating Actors |Patient or Caregiver|
+|Goal |Allow user to log in and show the appropriate dashboard/landing page for user type|
+||Also allows user to create a new profile|
+|Trigger |Open app without having logged in previously|
+|Precondition |User is not already logged in (or has logged out)|
+|PostCondition |Appropriate dashboard/landing/home page is shown for user type if login, launches createProfile task if they choose to do that|
+|Basic flow| 1)The application provides a box to input theLogin Info <br> 2)User inserts their login information <br>3)User selects the “Login” Button<br>4)The application directs the user into the main menu for the type of user|
+|Exceptions|**The login info does not match any existing profile** <br>1) Systems prompt the user put in a valid login information <br> 2) The user enters the right login info and goes back to 3|
