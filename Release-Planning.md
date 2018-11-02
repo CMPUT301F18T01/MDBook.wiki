@@ -1,3 +1,5 @@
+
+
 | **﻿DATE**              | **RELEASE**                                                                                                                        |
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------|
 | November 2nd      | UML Design (Part 3)                                                                                                            |
@@ -48,5 +50,5 @@
 |                   | Each photograph under 65536 bytes.                                                                                             |
 |                   | Searching option (keywords and/or geolocation and/or body location).                                                           |
 |                   | Creating behavioral design documentation.                                                                                      |
-|                   | Preparing a product promotional video and demonstration.                                                                       |
-|                   |                                                                                                                                |
+|                   | Preparing a product promotional video and demonstration. | 
+|December 3rd        |**Delivery Final version of application**|                                                                                                                                                                                                   
