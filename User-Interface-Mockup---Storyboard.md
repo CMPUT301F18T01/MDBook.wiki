@@ -11,7 +11,7 @@
 ![Patient Homepage](https://github.com/CMPUT301F18T01/MDBook/blob/master/Storyboard%20Doc/StoryBoard%20Pictures/Patient%20homepage.png)
 
 ## [Patient Option Menu](https://github.com/CMPUT301F18T01/MDBook/blob/master/Storyboard%20Doc/StoryBoard%20Pictures/OptionMenu.png)
-<img src="https://github.com/CMPUT301F18T01/MDBook/blob/master/Storyboard%20Doc/StoryBoard%20Pictures/OptionMenu.png" width="2560" height ="600" >
+<img src="https://github.com/CMPUT301F18T01/MDBook/blob/master/Storyboard%20Doc/StoryBoard%20Pictures/OptionMenu.png" width="2560" height ="550" >
 
 
 ## [Patient Add Problem](https://github.com/CMPUT301F18T01/MDBook/blob/master/Storyboard%20Doc/StoryBoard%20Pictures/PatientAddProblem.png)
