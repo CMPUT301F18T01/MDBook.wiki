@@ -51,4 +51,4 @@
 |                   | Searching option (keywords and/or geolocation and/or body location).                                                           |
 |                   | Creating behavioral design documentation.                                                                                      |
 |                   | Preparing a product promotional video and demonstration. | 
-|December 3rd        |**Delivery Final version of application**|                                                                                                                                                                                                   
+|December 3rd       | **Delivery Final version of application**       |                                                                                                                                                                                            
