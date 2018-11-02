@@ -9,14 +9,23 @@
 |Trigger |“New problem” button is selected|
 |Precondition |Current user is (logged in) patient|
 |PostCondition |Problem is created and trigger for changes to be synced when possible is set. User is prompted to create a new record for the problem. On confirm, they are launched into the CreateRecord task, otherwise they are sent to the landing page (viewproblems task)|
+|Basic flow |1. User selects the new problem Button<br>2.The application displays a box and prompts the users to input a problem<br>3. User inputs the problem<br>4.The application displays a box and prompts the users to input create a new record <br>5.The user creates a record|
+|Exceptions | **Invalid Problem Input** <br> 1. The user doesn’t input a problem <br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The systems informs the user a problem can’t be left blank<br>&nbsp;&nbsp;&nbsp;&nbsp;1.2 The user inputs a fill out the problem and goes back to 3|
 
-| Use Case |US 01.02.01, US 07.01.02 ViewProblems |
+
+
+| Use Case |US 01.02.01, US 07.01.02 ViewProblemsList |
 |-|-|
 |Participating Actors |Patient or Caregiver|
 |Goal |Show a list of problems for the selected patient|
 |Trigger |“View Problems” button on patient page is selected|
 |Precondition |Patient is current user or current user is a Caregiver|
 |PostCondition |List of problems for selected patient is shown|
+|Basic flow | 1. The user clicks the view problems button <br>2.The application will display a list of the problems |
+|Exceptions| **No Existing Problem Exception** <br>1. The user has no existing problems<br> &nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no exist problem|
+
+
+
 
 | Use Case |US 01.03.01 ViewProblem|
 |-|-|
@@ -31,6 +40,8 @@
 |Trigger |“Problem” is selected from ViewProblems task|
 |Precondition |Patient is current user or current user is a Caregiver, user is in “View Problems” task|
 |PostCondition |Information for problem and ability to view associated records or if user is the patient, option to edit problem is shown|
+|Basic flow | 1) The User clicks on a problem which is displayed on a scrollable list<br> 2) The application displays all the information on the selected problems.|
+|Exceptions| N/A |
 
 | Use Case |US 01.03.01 EditProblem|
 |-|-|
@@ -39,6 +50,9 @@
 |Trigger |“Edit” button is selected on Problem view|
 |Precondition |Current user is a patient, user is in ViewProblem task|
 |PostCondition |Problem is edited, changes are saved locally, trigger for changes to be synced when possible is set and user is returned to ViewProblem task|
+|Basic flow| 1) The user selects the “editProblem” button in the problem view <br> 2) The application displays all the boxes for problem details <br> 3) The user edits the details that require changes<br> 4) The user clicks save and the systems saves the changes<br> 5) User is taken back to the scrollable problem list view|
+|Exceptions| **Input Error Exception** <br>1 The user leaves one of the details being edit and clicks save <br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that a field cannot be left blank<br>&nbsp;&nbsp;&nbsp;&nbsp;1.2 The user completes all the required fields and goes back to 4|
+
 
 | Use Case |US 01.04.01 DeleteProblem|
 |-|-|
@@ -47,6 +61,8 @@
 |Trigger |“Delete” button is selected|
 |Precondition |Current user is a patient and is in ViewProblem task|
 |PostCondition |Problem and associated data (records, photos, etc) are deleted. Trigger for changes to be synced when possible is set and user is returned to ViewProblems task|
+|Basic flow|1) The user clicks on the delete button<br> 2) The system removes all the information about that record and the record itself <br> 3) The system saves the changes made<br> 4)The system updates the scrollable view problems list|
+|Exceptions| **No Existing Problem Exception** <br>1. The user has no existing problems<br> &nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no exist problem|
 
 | Use Case |US 02.07.01 AddProblemComment|
 |-|-|
@@ -55,27 +71,22 @@
 |Trigger |“Add Comment” button is selected|
 |Precondition |Current user is a Caregiver, user is in ViewProblem task for the problem and patient they want to comment on|
 |PostCondition |Comment is added, changes are saved locally, trigger for changes to be synced when possible is set and user is returned to the ViewProblem task|
+|Basic flow| 1) The user click on the add problem button <br>2) A field is displayed for user (caregiver) to add a comment <br>3) The caregiver fill the comment field <br>4) The caregiver clicks save <br>5) The system saves the changes|
+|Exceptions| **Input Error Exception** <br>1 The user leaves one of the details being edit and clicks save <br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that a field cannot be left blank<br>&nbsp;&nbsp;&nbsp;&nbsp;1.2 The user completes all the required fields and goes back to 4|
 
-| Use Case |US 02.10.01 ViewSlideShow|
-|-|-|
-|Participating Actors |Patient|
-|Goal |Show a scrollable slideshow of all the images associated to a certain problem (images will be nested in records that are attached to the problem and must be pulled from there). Allowing the patient view (and show) the progression of the problem|
-|Trigger |“Slideshow” button is selected|
-|Precondition |Current user is a patient and in the ViewProblem task|
-||Problem has at least one associated record with at least one photo|
-|PostCondition |Slideshow is shown, upon exiting slideshow user is returned to ViewProblem task|
+
 
 | Use Case |US 02.02.01 CreateRecord|
 |-|-|
 |Participating Actors |Patient|
-|Goal |Create a new record for the selected problem. Optional attributes include|
-||Required attributes include|
-||Title|
-||Date |
-||Timestamp |
+|Goal |Create a new record for the selected problem. Optional attributes include: Location (launching PickLocation task), photo(s) (launching TakePhoto task), Comment and Body location. Required attributes include Title and Date|
+||Required attributes include <br>Title <br>Date<br>Timestamp |
 |Trigger |Pressing the “Create new Record” button|
 |Precondition |User is a patient, inside the ViewProblem task|
 |PostCondition |Record is saved and linked to the particular problem. Changes are saved locally and trigger to sync when possible is set. User is returned/sent to the viewRecords task for selected problem|
+|Basic flow| 1)The user click on the create record button <br>2)The system displays all the fields specify the required ones. <br>3)The User completes all the required field for a problem <br>4) The user clicks save <br>5)The system saves the changes|
+|Exceptions| **Required Field Not Completed** <br>The user leaves a required filled blank and tries to save it <br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system prompts the user to complete the required field<br>&nbsp;&nbsp;&nbsp;&nbsp;1.2 The user completed the required field and goes back to 4|
+
 
 | Use Case |US 02.03.01 AddGeoLocationToRecord|
 |-|-|
@@ -84,6 +95,8 @@
 |Trigger |Pressing the “Add Geo-Location” button|
 |Precondition |User is a patient, inside the ViewProblem task|
 |PostCondition |Geo-Location is successfully added to the record|
+|Basic flow| 1) The user clicks the addGeoLocation button<br> 2)User can tag a location from map that shows up|
+|Exception| N/A|
 
 | Use Case |US 02.04.01 AddBodyLocationToRecord|
 |-|-|
@@ -92,6 +105,8 @@
 |Trigger |Pressing the “Add Body-Location” button|
 |Precondition |User is a patient, inside the ViewProblem task|
 |PostCondition |Body-Location is successfully added to the record|
+|Basic flow| 1) The user clicks the addBodyLocation button<br> 2)User can tag a location from body image that shows up|
+|Exception| N/A|
 
 | Use Case |US 02.06.01 AddPhotoToRecord|
 |-|-|
@@ -100,14 +115,20 @@
 |Trigger |Pressing the “Add Photo” button|
 |Precondition |User is a patient, inside the ViewProblem task|
 |PostCondition |photo is successfully added to his record|
+|Basic flow| 1) The user clicks the addPhoto button<br> 2)User has the option to select from gallery or open camera<br>&nbsp;&nbsp;&nbsp;&nbsp;2.1)If user selects from gallery, add photo from gallery to record<br>&nbsp;&nbsp;&nbsp;&nbsp;2.2)If user opens camera, take picture and add to record if approved by the user. If the photo is not approved, allow option to take another.|
+|Exception| N/A|
 
-| Use Case |US 02.01.01 ViewRecords|
+| Use Case |US 02.01.01 ViewRecordList|
 |-|-|
 |Participating Actors |Patient or Care Provider |
 |Goal |Show a list of records for the selected problem|
 |Trigger |“View Records” button is selected|
 |Precondition |User is a logged in patient or care provider and is in the ViewProblem task|
 |PostCondition |List of records is shown, from there user can choose to view a record or return to ViewProblem task|
+|Basic flow| 1)The user click the view record button for a specific problem<br>2) The system displays the details for that specific problem|
+|Exceptions|**No Record Exist**<br>1.The user has no record attached to that problem<br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that they have no record attached to that problem
+
+
 
 | Use Case |10. ViewRecord|
 |-|-|
@@ -126,6 +147,8 @@
 |Trigger|“Edit” button is selected|
 |Precondition|User is a patient and is in the ViewRecord task|
 |PostCondition |After editing, any changes made to the record are saved locally and the trigger to sync the changes when possible is set. User is returned to the ViewRecord task which has been updated with their changes|
+|Exceptions| Input Error Exception
+1 The user leaves one of the details being edit and clicks save <br>&nbsp;&nbsp;&nbsp;&nbsp;1.1 The system informs the user that a field cannot be left blank<br>&nbsp;&nbsp;&nbsp;&nbsp;1.2 The user completes all the required fields and goes back to 4|
 
 | Use Case |US 04.01.01 - US 04.03.01 SearchProblems|
 |-|-|
@@ -250,5 +273,3 @@
 |Trigger |front body and back body will be displayed at the same time, and the user is going to choose the location.|
 |Precondition |User should enter where he is experiencing the symptoms on his/her body. |
 |PostCondition |The system will save the picture of the body location (or maybe the name of the body part).|
-
-
