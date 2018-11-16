@@ -6,7 +6,7 @@
 - Noah Burghardt -  _haondt_ - burghard@ualberta.ca
 - Raj Kapadia  - _rkkapadia_ - rkkapadi@ualberta.ca
 - Thomas Chan - _tcchan97_ - tcchan@ualberta.ca
-- Vanessa Peng - _Vanessa0122_ - yp4@ualberta.ca
+- Vanessa Peng - _ Vanessa0122/ 301git _ - yp4@ualberta.ca
 
 **TA:** Shaiful Chowdhury
  
