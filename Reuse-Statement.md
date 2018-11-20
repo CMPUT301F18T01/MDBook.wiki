@@ -1,2 +1,2 @@
-**[Jest](https://github.com/searchbox-io/Jest/tree/master/jest)**: ElasticsearchController and associated tests.
+**[Jest](https://github.com/searchbox-io/Jest/tree/master/jest)**: ElasticsearchController and associated tests.  
 **[Student-picker](https://github.com/abramhindle/student-picker)**: Loosely provided a base for UserManager.
