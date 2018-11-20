@@ -49,6 +49,7 @@
 |                   | Offline Behaviour.                                                                                                             |
 |                   | Each photograph under 65536 bytes.                                                                                             |
 |                   | Searching option (keywords and/or geolocation and/or body location).                                                           |
-|                   | Creating behavioral design documentation.                                                                                      |
+|                   | Creating behavioral design documentation.
+|                   | Passing data through activities                                                                 |                   | Generate JavaDoc |
 |                   | Preparing a product promotional video and demonstration. | 
 |December 3rd       | **Delivery Final version of application**       |                                                                                                                                                                                            
