@@ -22,7 +22,7 @@
 - Addressing Feedback
 - [UML Class Diagram](https://github.com/CMPUT301F18T01/MDBook/wiki/UML-Class-Diagram)
 - Unit Tests
-
+----
 **Project Part 4 Deliverables**
 - Addressing Feedback
 - [Code Base](https://github.com/CMPUT301F18T01/MDBook/tree/master/)
