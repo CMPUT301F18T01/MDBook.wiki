@@ -42,7 +42,7 @@
 |                   |                                                                                                                                |
 |                   |                                                                                                                                |
 | **DATE**              | **IMPLEMENTATIONS TO BE DEFERRED FOR PROJECT 5**                                                                                       |
-| December 2nd 2018 | Slideshow, Geolocation, Body                                                                                                                     |
+| December 2nd 2018 | Slideshow, Geolocation, Bodylocation, Add Photographs, Pass data through activities                                                                                                                    |
 |                   | Consistent photographs/photographs in general.                                                                                 |
 |                   | Selecting Location/ location in detail.                                                                                        |
 |                   | Commenting for patients.                                                                                                       |
