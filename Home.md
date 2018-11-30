@@ -1,7 +1,7 @@
 ### Welcome to the MDBook wiki!
 ---
 ## Team Members
-- James Aina - _Jydobee_ - jaina@ualberta.ca
+- James Aina - _Jydobee/James Aina_ - jaina@ualberta.ca
 - Jayanta Chatterjee - _jay064_ - jayanta@ualberta.ca
 - Noah Burghardt -  _haondt_ - burghard@ualberta.ca
 - Raj Kapadia  - _rkkapadia_ - rkkapadi@ualberta.ca
